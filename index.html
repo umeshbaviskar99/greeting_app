@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Greeting App By Umesh</title>
+</head>
+<body>
+    <h1> Greeting App </h1>
+    <h2 id="id_msg"></h2>
+
+<script>
+    let msg = document.getElementById("id_msg");
+    let d = new Date();
+    let hr = d.getHours();
+
+    if (hr < 12) {
+        msg.textContent = "Good Morning, Nisha";
+        document.body.style.backgroundColor = "lightyellow";
+    }
+    else if (hr < 16) {
+        msg.textContent = "Good Afternoon, Nisha";
+        document.body.style.backgroundColor = "lightblue";
+    }
+    else if (hr < 21) {
+        msg.textContent = "Good Evening, Nisha";
+        document.body.style.backgroundColor = "orange";
+    }
+    else {
+        msg.textContent = "Good Night, Nisha";
+        document.body.style.backgroundColor = "#312F36";
+        document.body.style.color = "white";
+    }
+</script>
+    
+</body>
+</html>
